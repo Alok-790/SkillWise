@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./skillwise/backend",
+        "./skillwise/backend"
+    ]
+}
